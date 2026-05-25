@@ -1,0 +1,2 @@
+.scroll-top { position: fixed; right: 20px; bottom: 20px; width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--line); background: linear-gradient(135deg, var(--primary), var(--secondary)); color: #07101d; display: grid; place-items: center; font-size: 1.4rem; cursor: pointer; opacity: 0; transform: translateY(16px); pointer-events: none; transition: .25s ease; z-index: 30; }
+.scroll-top.show { opacity: 1; transform: translateY(0); pointer-events: auto; }

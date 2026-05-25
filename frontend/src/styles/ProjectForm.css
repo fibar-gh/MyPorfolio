@@ -1,0 +1,8 @@
+.project-form { border-radius: 28px; padding: 24px; display: flex; flex-direction: column; gap: 16px; }
+.project-form h2 { margin: 0; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.preview-img { width: 180px; height: 110px; object-fit: cover; border-radius: 16px; border: 1px solid var(--line); }
+.checkbox { display: flex; align-items: center; gap: 10px; }
+.checkbox input { width: auto; margin: 0; }
+.form-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+@media (max-width: 680px) { .form-grid { grid-template-columns: 1fr; } }
